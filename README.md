@@ -15,13 +15,13 @@ Software developer from Yerevan, Armenia.
 ## Current setup
 
 ```text
-        ,'''''.   simon@computer
-       |   ,.  |  OS       Windows 11
-       |  |  '_'  WSL      Fedora Linux
-  ,....|  |..     Kernel   WSL2
-.'  ,_;|   ..'    Terminal Windows Terminal
-|  |   |  |       Shell    PowerShell / bash
-|  ',_,'  |       CPU      Intel Core i5-1334U
- '.     ,'        RAM      31.69 GiB
-   '''''
+        ,'''''.   simon@fedora
+       |   ,.  |  OS        Fedora Linux 45 (Workstation)
+       |  |  '_'  Kernel    7.3.11-300.fc45.x86_64
+  ,....|  |..     WM        niri 26.04 (Wayland)
+.'  ,_;|   ..'    Terminal  Alacritty 0.17.0
+|  |   |  |       Shell     bash 5.3.15
+|  ',_,'  |       CPU       Intel Core i5-1334U
+ '.     ,'        GPU       Intel Iris Xe Graphics
+   '''''          RAM       31.0 GiB
 ```
