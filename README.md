@@ -16,12 +16,12 @@ Software developer from Yerevan, Armenia.
 
 ```text
         ,'''''.   simon@fedora
-       |   ,.  |  OS        Fedora Linux 45 (Workstation)
+       |   ,.  |  OS        Fedora Linux 45
        |  |  '_'  Kernel    7.3.11-300.fc45.x86_64
   ,....|  |..     WM        niri 26.04 (Wayland)
 .'  ,_;|   ..'    Terminal  Alacritty 0.17.0
 |  |   |  |       Shell     bash 5.3.15
 |  ',_,'  |       CPU       Intel Core i5-1334U
  '.     ,'        GPU       Intel Iris Xe Graphics
-   '''''          RAM       31.0 GiB
+   '''''          RAM       32 GB
 ```
